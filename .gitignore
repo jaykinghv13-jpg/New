@@ -1,0 +1,12 @@
+# Variables de entorno - nunca subir al repositorio
+.env
+.env.local
+.env.production
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
